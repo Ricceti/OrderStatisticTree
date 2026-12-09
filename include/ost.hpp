@@ -2,13 +2,13 @@
 #define OST_HPP
 
 struct Node {
-    int key;
-    Node* left;
-    Node* right;
-    int height;
-    int size;
+  int key;
+  Node* left;
+  Node* right;
+  int height;
+  int size;
 
-    Node(int k);
+  Node(int k);
 };
 
 int height(Node* t);
